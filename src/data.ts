@@ -81,7 +81,7 @@ export const experience: Job[] = [
     period: "May 2023 - Aug 2023",
     bullets: [
       "Teaching assistant for a React & Node.js web development bootcamp run with Bogotá City Hall.",
-      "Designed hands-on projects and exercises reinforcing UI/UX and code-quality best practices.",
+      "Answered students' questions, helped them debug their projects and graded their assignments.",
     ],
     stack: ["React", "Node.js", "Teaching"],
   },
